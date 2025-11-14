@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Stack Sans Text", sans-serif;
+    font-style: normal;
+    
+}
+
+
+.container-fluid {
+    width: 100%;
+    background-color: black;
+}
+
+/* Header */
+
+.header-content {
+    background-color: black;
+    background-image: url(./Image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-wrap: wrap;
+    
+}
+
+.header-name {
+    color:yellow;
+    font-size: 30px ;
+}
+
+.button {
+    border-radius: 5px;
+    padding: 10px 40px;
+    font-size: 0.70em;
+    border: none;
+    background-color: yellow;
+    color: black;
+}
+
+.button:hover {
+    background-color: wheat;
+    cursor: pointer;
+}
+
+.top-content {
+    color:white;
+    text-align: center;
+    padding: 150px;
+    margin-top: 40px;
+}
+
+.top-content--title {
+    margin-bottom: 10px;
+    font-size: 50px;
+}
+
+.top-content--description {
+    color: whitesmoke;
+    margin-bottom: 10px;
+}
+
+.middle-content {
+    display: flex;
+    justify-content: space
+    flex-wrap: wrap;
+}
+
+.middle-content--items {
+    color:white;
+}
+
+/* Features*/
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.panel {
+  background-color: grey;
+  border-radius: 12px;
+  padding: 20px;
+  width: 230px;
+  height: 200px;
+  text-align: center;
+  color:white;
+}
+
+.panel-title {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+
+.panel-subtitle {
+    font-size: 15px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 30px;
+  margin-top: 20px;
+}
+
+/* Bottom Content*/
+
+.bottom-content {
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 0 20px 0;
+    flex-wrap: wrap;
+}
+
+.bottom-content--left {
+    max-width: 320px;
+    margin-right: 20px;
+}
+
+.bottom-title {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.bottom-description {
+    color: black;
+    margin-bottom: 20px;
+    margin-right: 50px;
+    line-height: 1.5;
+    font-size: 13px;
+}
+
+.bottom-button {
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.bottom-content--right {
+    margin-left: 20px;
+}
+
+.footer {
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-size: 15px;
+}
+
